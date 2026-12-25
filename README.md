@@ -13,15 +13,26 @@ The themes also color identifiers, properties, punctuation, and brackets in red,
 
 ### From the Open VSX Registry
 
-Search for "Christmas Theme" in the Extensions view and install it.
+Available in editors that use Open VSX, such as IBM Bob and VSCodium.
 
-### From a VSIX file
+1. Open the Extensions view.
+2. Search for **Christmas Theme**.
+3. Click **Install**.
+
+### From source (VSIX)
+
+Use this option if the extension is not available in your editor's marketplace, such as in Visual Studio Code.
 
 ```bash
+git clone https://github.com/ayatokura/christmas-theme.git
+cd christmas-theme
 npx @vscode/vsce package
 ```
 
-In the Extensions view, choose **Install from VSIX...** and select the generated `.vsix` file.
+Then install the generated `.vsix` file:
+
+- In the Extensions view, open the `...` menu, choose **Install from VSIX...**, and select the file.
+- Or, in editors that provide a command line, run `code --install-extension christmas-theme-<version>.vsix`.
 
 ## Usage
 
@@ -59,19 +70,6 @@ Run **Preferences: File Icon Theme** and select `Christmas Icons 🎄` to give t
 
 1. Open this folder in Bob (or VS Code) and press `F5` to start an Extension Development Host.
 2. Edit `themes/*.json` to see your color changes.
-
-## Publishing
-
-```bash
-# Build the VSIX
-npx @vscode/vsce package
-
-# Publish to Open VSX (requires a namespace and an access token)
-npx ovsx create-namespace <publisher>   # first time only
-npx ovsx publish christmas-theme-<version>.vsix -p <OPEN_VSX_TOKEN>
-```
-
-Before publishing, set `publisher` and `repository` in [`package.json`](package.json) to your own values.
 
 ## License
 
