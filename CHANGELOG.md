@@ -3,6 +3,7 @@
 ## [1.3.1] - 2026-12-25
 
 - Translated the extension description, README, and changelog to English
+- Added installation and uninstallation instructions to the README
 
 ## [1.3.0] - 2026-12-25
 

@@ -66,6 +66,14 @@ Run **Preferences: File Icon Theme** and select `Christmas Icons 🎄` to give t
 | Gold | `#ffd23f` | `#b07800` |
 | Background | `#0f1a14` | `#fbfdfb` |
 
+## Uninstallation
+
+1. Open the Extensions view.
+2. Search for **Christmas Theme** in the installed extensions list.
+3. Click the gear icon and choose **Uninstall**.
+
+If the editor was using one of the themes, it falls back to the default theme. To switch before uninstalling, run **Preferences: Color Theme** and **Preferences: File Icon Theme**, and select another theme.
+
 ## Development
 
 1. Open this folder in Bob (or VS Code) and press `F5` to start an Extension Development Host.
