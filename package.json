@@ -1,0 +1,64 @@
+{
+  "name": "christmas-theme",
+  "displayName": "Christmas Theme",
+  "description": "Festive Christmas color themes (dark and light) in red, green, gold, and snow white, plus a Christmas file icon theme. For IBM Bob and VS Code-compatible editors.",
+  "version": "1.3.1",
+  "publisher": "ayatokura",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "christmas",
+    "xmas",
+    "holiday",
+    "red",
+    "green",
+    "dark",
+    "light",
+    "IBM Bob"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0f1a14",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayatokura/christmas-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ayatokura/christmas-theme/issues"
+  },
+  "homepage": "https://github.com/ayatokura/christmas-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Christmas Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/christmas-night-color-theme.json"
+      },
+      {
+        "label": "Christmas Snow",
+        "uiTheme": "vs",
+        "path": "./themes/christmas-snow-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "christmas-icons",
+        "label": "Christmas Icons 🎄",
+        "path": "./icons/christmas-icon-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish:vsx": "ovsx publish -p $OVSX_PAT",
+    "publish:vsce": "vsce publish"
+  }
+}

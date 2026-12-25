@@ -1,0 +1,5 @@
+.bob/**
+.gitignore
+.github/**
+scripts/**
+**/*.vsix

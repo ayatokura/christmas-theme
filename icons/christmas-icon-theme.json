@@ -1,0 +1,127 @@
+{
+  "iconDefinitions": {
+    "_tree": {
+      "iconPath": "./svg/tree.svg"
+    },
+    "_star": {
+      "iconPath": "./svg/star.svg"
+    },
+    "_santa": {
+      "iconPath": "./svg/santa.svg"
+    },
+    "_gift": {
+      "iconPath": "./svg/gift.svg"
+    },
+    "_gift-open": {
+      "iconPath": "./svg/gift-open.svg"
+    },
+    "_snowflake": {
+      "iconPath": "./svg/snowflake.svg"
+    },
+    "_candycane": {
+      "iconPath": "./svg/candycane.svg"
+    },
+    "_bell": {
+      "iconPath": "./svg/bell.svg"
+    },
+    "_stocking": {
+      "iconPath": "./svg/stocking.svg"
+    },
+    "_wreath": {
+      "iconPath": "./svg/wreath.svg"
+    },
+    "_snowman": {
+      "iconPath": "./svg/snowman.svg"
+    },
+    "_gingerbread": {
+      "iconPath": "./svg/gingerbread.svg"
+    },
+    "_ornament": {
+      "iconPath": "./svg/ornament.svg"
+    }
+  },
+  "file": "_snowflake",
+  "folder": "_gift",
+  "folderExpanded": "_gift-open",
+  "rootFolder": "_tree",
+  "rootFolderExpanded": "_tree",
+  "fileExtensions": {
+    "js": "_star",
+    "jsx": "_star",
+    "mjs": "_star",
+    "cjs": "_star",
+    "ts": "_ornament",
+    "tsx": "_ornament",
+    "yml": "_ornament",
+    "yaml": "_ornament",
+    "toml": "_ornament",
+    "env": "_ornament",
+    "ini": "_ornament",
+    "json": "_stocking",
+    "jsonc": "_stocking",
+    "md": "_candycane",
+    "mdx": "_candycane",
+    "txt": "_candycane",
+    "rst": "_candycane",
+    "html": "_tree",
+    "htm": "_tree",
+    "xml": "_tree",
+    "vue": "_tree",
+    "svelte": "_tree",
+    "css": "_wreath",
+    "scss": "_wreath",
+    "sass": "_wreath",
+    "less": "_wreath",
+    "py": "_snowman",
+    "ipynb": "_snowman",
+    "rb": "_snowman",
+    "php": "_snowman",
+    "java": "_gingerbread",
+    "kt": "_gingerbread",
+    "go": "_gingerbread",
+    "rs": "_gingerbread",
+    "c": "_gingerbread",
+    "h": "_gingerbread",
+    "cpp": "_gingerbread",
+    "cs": "_gingerbread",
+    "swift": "_gingerbread",
+    "sh": "_bell",
+    "bash": "_bell",
+    "zsh": "_bell",
+    "bat": "_bell",
+    "ps1": "_bell",
+    "log": "_bell",
+    "png": "_santa",
+    "jpg": "_santa",
+    "jpeg": "_santa",
+    "gif": "_santa",
+    "svg": "_santa",
+    "webp": "_santa",
+    "ico": "_santa"
+  },
+  "fileNames": {
+    "package.json": "_gift",
+    "package-lock.json": "_gift",
+    "README.md": "_santa",
+    "readme.md": "_santa",
+    "LICENSE": "_bell",
+    ".gitignore": "_snowflake",
+    "CHANGELOG.md": "_candycane"
+  },
+  "folderNames": {
+    "src": "_tree",
+    "node_modules": "_snowflake",
+    ".git": "_snowflake",
+    ".github": "_bell",
+    "themes": "_ornament",
+    "icons": "_star"
+  },
+  "folderNamesExpanded": {
+    "src": "_tree",
+    "node_modules": "_snowflake",
+    ".git": "_snowflake",
+    ".github": "_bell",
+    "themes": "_ornament",
+    "icons": "_star"
+  }
+}
